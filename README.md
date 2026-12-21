@@ -2,7 +2,7 @@
 
 A simple 2048 game built with HTML, CSS and JavaScript.
 
-**[Play it here](https://safayetsajidd.github.io/2048-game/)**
+**[Play it here](https://safayetsajidd.github.io/2048/)**
 
 ## How to play
 
